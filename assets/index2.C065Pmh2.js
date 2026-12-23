@@ -1,0 +1,1 @@
+import{q as e}from"./theme.CZ25-KmO.js";var t=e({defaults:{"@type":`AggregateRating`}});export{t as aggregateRatingResolver};
